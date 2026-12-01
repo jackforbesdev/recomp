@@ -1,0 +1,23 @@
+# Original game files and disc images
+/local/
+*.bin
+*.cue
+*.iso
+*.chd
+*.wad
+*.nsf
+*.nsd
+
+#Rust build files
+/target/
+
+# Generated game builds
+/builds/
+
+# IDE config files
+/.idea/
+/.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db

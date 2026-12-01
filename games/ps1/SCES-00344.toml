@@ -1,0 +1,12 @@
+[game]
+title = "Crash Bandicoot"
+platform = "ps1"
+serial = "SCES-00344"
+region = "PAL"
+edition = "Platinum"
+
+[executable]
+filename = "SCES_003.44"
+format = "PS-X EXE"
+size = "290816"
+sha256 = "2DADD767B22AFA6131A80FE194525427F57F17A07926426C683F495C3E85A764"
