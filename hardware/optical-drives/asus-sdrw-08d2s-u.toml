@@ -1,0 +1,62 @@
+[drive]
+manufacturer = "ASUS"
+model = "SDRW-08D2S-U"
+firmware = "A814"
+interface = "USB 2.0"
+
+[configuration]
+read_method = "BE"
+sector_order = "DATA_SUB_C2"
+read_offset_known = false
+
+[[configuration.data_disc]]
+force_unscrambled = true
+read_speed = 8
+reference_hash_match = true
+
+[testing]
+utility = "Redumper"
+utility_build = "b772"
+date = "2026-12-01"
+verified = false
+
+[[testing.attempts]]
+method = "default"
+read_speed = 16
+sector_order = "DATA_C2_SUB"
+status = "aborted"
+notes = "Incorrect sector order caused excessive C2 errors."
+
+[[testing.attempts]]
+method = "auto-detect"
+read_speed = 16
+sector_order = "DATA_SUB_C2"
+status = "failed"
+c2_errors = 0
+skipped_sectors = 1
+skipped_samples = 8
+subchannel_shift = -3
+pregap_readable = false
+notes = "Disc read completed but failed during split validation."
+
+[[testing.attempts]]
+method = "refine"
+read_speed = 8
+retries = 100
+status = "failed"
+recovered_samples = 0
+notes = "Refinement didn't resolve any missing samples."
+
+[[testing.attempts]]
+method = "force-unscrambled"
+read_speed = 8
+retries = 100
+sector_order = "DATA_SUB_C2"
+status = "success"
+scsi_errors = 0
+c2_errors = 0
+q_errors = 1738
+data_validation_errors = 0
+pregap_readable = false
+reference_hash_match = true
+notes = "Successfully produced a reference-matching Mode 2 data track"

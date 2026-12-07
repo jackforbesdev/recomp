@@ -3,10 +3,56 @@ title = "Crash Bandicoot"
 platform = "ps1"
 serial = "SCES-00344"
 region = "PAL"
+release = "Europe, Australia"
 edition = "Platinum"
+
+[disc]
+format = "MODE2/2352"
+tracks = 1
+sectors = 267697
+size = 629623344
+mode2_form1_sectors = 267693
+mode2_form2_sectors = 4
+mode2_form2_edc = false
+crc32 = "fd11eb1e"
+md5 = "c50abf968e9c2edff47ad8235d84c04a"
+sha1 = "e95b3dd1deebf32f33a7194535353cc8f2d7cab5"
+sha256 = "5ce711e16fdc01fe7796d0b9a56a3cf57ee1b89338784024f6a884ae847ff4c0"
 
 [executable]
 filename = "SCES_003.44"
 format = "PS-X EXE"
-size = "290816"
-sha256 = "2DADD767B22AFA6131A80FE194525427F57F17A07926426C683F495C3E85A764"
+size = 290816
+date = 1996-09-16
+sha256 = "2dadd767b22afa6131a80fe194525427f57f17a07926426c683f495c3e85a764"
+
+[protection]
+libcrypt = false
+anti_modchip = false
+
+[verification]
+reference = "Redump"
+date = 2026-12-01
+scope = "main_data_track"
+verified = true
+
+[verification.executable]
+method = "sha256"
+physical_copy_match = true
+source = "verified_disc_image"
+extraction_utility = "IsoBuster"
+extraction_utility_version = "5.8"
+date = 2026-12-01
+
+[boot_config]
+filename = "SYSTEM.CNF"
+size = 66
+sha256 = "0bb01d391a5be4acb253e3675336f96db81c81860c4a1e20935dec7674e196de"
+
+[verification.boot_config]
+method = "sha256"
+physical_copy_match = true
+source = "verified_disc_image"
+extraction_utility = "IsoBuster"
+extraction_utility_version = "5.8"
+date = 2026-12-01
