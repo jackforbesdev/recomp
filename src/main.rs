@@ -1,4 +1,4 @@
-use recomp::psx::exe::{parse, read_file};
+use recomp::platform::psx::exe::{parse, read_file};
 
 fn main() {
     let path = "local/crash-bandicoot-pal/extracted/SCES_003.44";
